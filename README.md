@@ -79,6 +79,12 @@ Devido ao tamanho dos arquivos processados e dos modelos serializados, os artefa
 
 ---
 
+## Artigo Científico
+
+A versão completa do estudo — *"Impacto Microclimático versus Senescência Biológica no Desempenho em Corridas de Rua no Brasil: Uma Análise Explicável em Larga Escala com Aprendizado de Máquina"* — está disponível diretamente neste repositório:
+
+- **Acesso ao PDF:** [`Impacto_Microclimatico_vs_Senescencia_Corridas_Brasil.pdf`](./Impacto_Microclimatico_vs_Senescencia_Corridas_Brasil.pdf)
+
 ## Como Citar
 
 ```bibtex
