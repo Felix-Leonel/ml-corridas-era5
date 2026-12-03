@@ -66,7 +66,7 @@ Devido ao tamanho dos arquivos processados e dos modelos serializados, os artefa
    ```bash
    pip install duckdb pandas numpy scikit-learn xgboost shap matplotlib
    ```
-4. Execute os notebooks/scripts na ordem do pipeline (curadoria Medalhão → treinamento/validação → análise SHAP e figuras).
+4. Abra e execute o notebook [`código_final.ipynb`](./código_final.ipynb) na ordem das células (carregamento dos artefatos → tabelas de métricas e SHAP → análise visual das figuras).
 
 ---
 
@@ -79,12 +79,13 @@ Devido ao tamanho dos arquivos processados e dos modelos serializados, os artefa
 
 ---
 
-## Artigo Científico e Apresentação
+## Artigo Científico, Slides e Código
 
-A versão completa do estudo — *"Impacto Microclimático versus Senescência Biológica no Desempenho em Corridas de Rua no Brasil: Uma Análise Explicável em Larga Escala com Aprendizado de Máquina"* — e o material de apresentação estão disponíveis diretamente neste repositório:
+A versão completa do estudo — *"Impacto Microclimático versus Senescência Biológica no Desempenho em Corridas de Rua no Brasil: Uma Análise Explicável em Larga Escala com Aprendizado de Máquina"* —, a apresentação e o notebook principal estão disponíveis diretamente neste repositório:
 
 - **Artigo completo (PDF):** [`artigo.pdf`](./artigo.pdf)
 - **Slides da apresentação (PDF):** [`slides.pdf`](./slides.pdf)
+- **Notebook principal (Colab/Jupyter):** [`código.ipynb`](./código.ipynb)
 
 ---
 
