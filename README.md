@@ -79,11 +79,14 @@ Devido ao tamanho dos arquivos processados e dos modelos serializados, os artefa
 
 ---
 
-## Artigo Científico
+## Artigo Científico e Apresentação
 
-A versão completa do estudo — *"Impacto Microclimático versus Senescência Biológica no Desempenho em Corridas de Rua no Brasil: Uma Análise Explicável em Larga Escala com Aprendizado de Máquina"* — está disponível diretamente neste repositório:
+A versão completa do estudo — *"Impacto Microclimático versus Senescência Biológica no Desempenho em Corridas de Rua no Brasil: Uma Análise Explicável em Larga Escala com Aprendizado de Máquina"* — e o material de apresentação estão disponíveis diretamente neste repositório:
 
-- **Acesso ao PDF:** [`artigo.pdf`](./artigo.pdf)
+- **Artigo completo (PDF):** [`artigo.pdf`](./artigo.pdf)
+- **Slides da apresentação (PDF):** [`slides.pdf`](./slides.pdf)
+
+---
 
 ## Como Citar
 
